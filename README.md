@@ -5,7 +5,7 @@ I create video edits, photo manipulations, posters, and illustrations using Adob
 
 ## Premiere Pro Showreel
 
-[Watch my showreel on YouTube]((https://youtu.be/F4bHVibevtY?si=C_89BPfwp987td9P))
+[Watch my showreel on YouTube](https://youtu.be/F4bHVibevtY?si=VKaGMjyXBHfST9VC)
 
 ## Photoshop
 
