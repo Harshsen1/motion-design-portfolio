@@ -7,6 +7,10 @@ I create video edits, photo manipulations, posters, and illustrations using Adob
 
 [Watch my showreel on YouTube](https://youtu.be/F4bHVibevtY?si=VKaGMjyXBHfST9VC)
 
+## After Effects Short Showreel
+
+[Watch my showreel on YouTube](https://youtu.be/e0lMgo5ncKo?si=ZaaWoZE2aSXHS-DB)
+
 ## Photoshop
 
 ### Inception Double Exposure Poster
